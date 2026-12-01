@@ -1,10 +1,10 @@
 {
-  "_rev": 139,
+  "_rev": 140,
   "version": 4,
-  "updatedAt": "2026-12-01T19:09:39.937Z",
+  "updatedAt": "2026-12-01T19:09:50.378Z",
   "indexShards": {
     "2026": {
-      "count": 152,
+      "count": 154,
       "shardCount": 25
     }
   },
