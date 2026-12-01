@@ -1,7 +1,7 @@
 {
-  "_rev": 166,
+  "_rev": 167,
   "version": 4,
-  "updatedAt": "2026-12-01T20:24:17.788Z",
+  "updatedAt": "2026-12-01T20:24:32.920Z",
   "indexShards": {
     "2026": {
       "count": 181,
@@ -234,9 +234,7 @@
         "statsRange": "week"
       },
       "reviewFixedCat": null,
-      "reviewFixedTags": [
-        "宗教"
-      ],
+      "reviewFixedTags": [],
       "reviewFixedSource": null,
       "reviewPinnedCats": [
         "段子"
