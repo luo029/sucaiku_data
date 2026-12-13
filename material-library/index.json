@@ -1,10 +1,10 @@
 {
-  "_rev": 180,
+  "_rev": 181,
   "version": 4,
-  "updatedAt": "2026-12-13T18:21:19.673Z",
+  "updatedAt": "2026-12-13T18:21:28.276Z",
   "indexShards": {
     "2026": {
-      "count": 194,
+      "count": 196,
       "shardCount": 30
     }
   },
@@ -132,7 +132,7 @@
       "snapshotCompress": true,
       "snapshotPath": "snapshots/",
       "snapshotAutoCleanup": true,
-      "lastSnapshotAt": 1796520122652,
+      "lastSnapshotAt": 1797186084590,
       "catSyncAction": "ask",
       "catConflictMode": "last-write",
       "trashAutoCleanupThreshold": 1000,
