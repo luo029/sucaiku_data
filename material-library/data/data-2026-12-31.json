@@ -14,12 +14,13 @@
     },
     {
       "id": "myacjendd4z12",
-      "text": "知我罪我，惟其春秋",
+      "text": "知我罪我，其惟春秋",
       "type": "收件箱",
       "source": "",
       "tags": [],
       "images": [],
-      "createdAt": 1798647932137
+      "createdAt": 1798647932137,
+      "updatedAt": 1798647960859
     }
   ]
 }
