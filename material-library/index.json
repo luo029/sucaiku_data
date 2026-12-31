@@ -1,7 +1,7 @@
 {
-  "_rev": 217,
+  "_rev": 218,
   "version": 4,
-  "updatedAt": "2026-12-30T19:22:02.744Z",
+  "updatedAt": "2026-12-31T19:31:40.905Z",
   "indexShards": {
     "2026": {
       "count": 232,
@@ -132,7 +132,7 @@
       "snapshotCompress": true,
       "snapshotPath": "snapshots/",
       "snapshotAutoCleanup": true,
-      "lastSnapshotAt": 1798478799171,
+      "lastSnapshotAt": 1798745496345,
       "catSyncAction": "ask",
       "catConflictMode": "last-write",
       "trashAutoCleanupThreshold": 1000,
